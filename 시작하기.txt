@@ -1,0 +1,6 @@
+SSM | 산청군 대피 접근성 분석
+기존 data 파일 8개를 data 폴더에 복사. facilities.json은 app.py 옆에 유지.
+이 폴더에서 실행:
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+시설명·주소·수용인원: 민방위대피시설_경상남도.csv 사용중 13곳. 지도상의 위치는 shelters.geojson 기준. 2m 이내 좌표로 연결.

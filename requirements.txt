@@ -1,0 +1,5 @@
+streamlit>=1.45,<2
+pandas>=2
+networkx>=3
+shapely>=2
+pyproj>=3
